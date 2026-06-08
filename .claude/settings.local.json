@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(mkdir -p \"/c/Users/glodi mukomo/Downloads/ACL_WEB/.claude\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node -e \"const icons = require\\('./node_modules/lucide-react'\\); console.log\\(Object.keys\\(icons\\).filter\\(k => k.toLowerCase\\(\\).includes\\('linked'\\) || k.toLowerCase\\(\\).includes\\('whatsapp'\\) || k.toLowerCase\\(\\).includes\\('social'\\)\\)\\)\")",
+      "Bash(cd \"/c/Users/glodi mukomo/Downloads/ACL_WEB\" && grep -r \"from 'lucide-react'\" src/components/ | sed \"s/.*import {//\" | sed \"s/} from.*//\" | tr ',' '\\\\n' | tr -d ' ' | sort -u)",
+      "Bash(node -e ' *)",
+      "Bash(ls \"/c/Users/glodi mukomo/Downloads/\" | grep -i \"acl\\\\|logo\" 2>/dev/null || echo \"not found\")",
+      "Bash(cp \"/c/Users/glodi mukomo/Downloads/logo.png\" \"/c/Users/glodi mukomo/Downloads/ACL_WEB/public/logo.png\" && echo \"done\")",
+      "Bash(npm run *)"
+    ]
+  }
+}
